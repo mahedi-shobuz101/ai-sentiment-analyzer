@@ -1,7 +1,7 @@
 # AI Customer Feedback & Sentiment Analyzer
 
-A lightweight full-stack AI web application that analyzes customer reviews and predicts sentiment (Positive/Negative) with a confidence score.
 
+**Live Demo:** https://ai-sentiment-analyzer-eutbhxggsmh7ocahevjrfr.streamlit.app/
 ## Tech Stack
 - **Frontend:** Streamlit Web UI
 - **Backend:** Python server-side inference pipeline
